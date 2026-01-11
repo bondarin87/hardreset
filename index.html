@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HARD RESET | Demolición interior selectiva</title>
+
+  <meta name="description" content="HARD RESET – Demolición interior selectiva.">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- FONDO FIJO -->
+  <div class="bg-fixed" aria-hidden="true"></div>
+
+  <!-- HERO -->
+  <header id="hero">
+    <div class="overlay">
+      <h1>HARD RESET</h1>
+      <p class="tagline">Demolición interior selectiva</p>
+
+      <p class="hero-text">
+        <span class="line line-1">Quitamos lo viejo.</span><br>
+        <span class="line line-2">Dejamos todo listo para empezar de nuevo.</span>
+      </p>
+
+      <a href="#cotizador" class="btn-primary">Simular precio</a>
+    </div>
+  </header>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <h2>Qué hacemos</h2>
+    <ul class="lista-servicios">
+      <li>Retiro de cerámica</li>
+      <li>Demolición puntual</li>
+      <li>Ranuras y huecos</li>
+      <li>Manejo de desmonte</li>
+    </ul>
+    <p class="nota">Demolición únicamente. No realizamos acabados.</p>
+  </section>
+
+  <!-- DIFERENCIAL -->
+  <section id="diferencial">
+    <h2>Por qué HARD RESET</h2>
+    <ul class="beneficios">
+      <li>Trabajo limpio</li>
+      <li>Herramienta profesional</li>
+      <li>Protección del entorno</li>
+      <li>Servicio preciso</li>
+    </ul>
+  </section>
+
+  <!-- COTIZADOR -->
+  <section id="cotizador">
+    <h2>Simula tu HARD RESET</h2>
+
+    <div class="opciones">
+      <button data-tipo="pared">Pared</button>
+      <button data-tipo="piso">Piso</button>
+      <button data-tipo="demo">Demolición</button>
+      <button data-tipo="hueco">Huecos</button>
+    </div>
+
+    <input type="number" id="cantidad" placeholder="Cantidad">
+
+    <label>
+      <input type="checkbox" id="desmonte"> Incluir desmonte
+    </label>
+
+    <div class="resultado">
+      <p id="estado-calculo">—</p>
+      <p id="precio">—</p>
+    </div>
+
+    <a id="btn-whatsapp" class="btn-secondary" target="_blank">Confirmar por WhatsApp</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>🔄 HARD RESET</p>
+    <p>Lima 2026</p>
+  </footer>
+
+  <!-- AUDIO -->
+  <audio id="metalSound" preload="auto">
+    <source src="metal-click.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+</body>
+</html>
